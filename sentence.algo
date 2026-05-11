@@ -1,0 +1,25 @@
+ALGORITHM Sentence
+VAR
+    C:CHAR;
+    ChartCount:INTEGER:=0;
+    WordCount:INTEGER:=0;
+    VowelsCount:INTEGER:=0
+BEGIN
+
+    Write("Enter the caractere at the end put a point: ");
+    Read(C);
+    WHILE (C <> ".") DO
+       Chartcount := ChartCount + 1;
+    IF (c = " ") THEN
+        WordCount:=WordCount +1
+    END_IF
+    IF (C = "A" OR C="E"vOR C="I" OR C ="O" OR C="U" OR C="a" OR C="e" OR C="i" OR C="o" OR C="u") THEN
+        VowelsCount:=VowelsCount +1
+    END_IF
+    read(C);
+    END_WHILE
+
+    Write("The length of the sentence is: ", ChartCount);
+    Write("The number of words in the sentence is: ", WordCount + 1);
+    Write("The number of vowels in the sentence is: ", VowelsCount);
+END
